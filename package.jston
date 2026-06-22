@@ -1,0 +1,12 @@
+{
+  "name": "voxel-combat-server",
+  "version": "1.0.0",
+  "description": "7/24 Dedicated Game Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "peer": "^1.0.2"
+  }
+}
